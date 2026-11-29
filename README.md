@@ -44,9 +44,7 @@ Full publication list: [Google Scholar](https://scholar.google.com/citations?hl=
 | Project | Description |
 |---|---|
 | Data Agent Studio | Transparent and controllable multi-agent system for data analysis. |
-| GuardPII | High-performance multilingual PII detection and masking. |
 | m-gpux | CLI toolkit for GPU workloads and model deployment on Modal. |
-| UIT-TiFo | Academic advising system powered by contextual RAG. |
 
 ## Honors & Awards
 
@@ -57,7 +55,9 @@ Full publication list: [Google Scholar](https://scholar.google.com/citations?hl=
 - Silver Medal — Kaggle RSNA Knee Abnormality Detection.
 - Silver Medal — National Student Olympiad 2024, Algebra.
 - Honorable Mention — National Student Olympiad 2025.
+- 1st place — Vietnamese Language and Speech Processing shared task (Vietnamese Spatial Reasoning on Textual Question Answering)
 
+  
 ## Technical Expertise
 
 **Languages:** Python, C++, SQL, Bash
