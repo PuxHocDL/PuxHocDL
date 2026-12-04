@@ -60,7 +60,7 @@ Full publication list: [Google Scholar](https://scholar.google.com/citations?hl=
   
 ## Technical Expertise
 
-**Languages:** Python, C++, SQL, Bash
+**Languages:** Python, SQL, Bash
 
 **AI/ML:** PyTorch, Transformers, Scikit-learn, CatBoost
 
