@@ -2,7 +2,7 @@
 
 AI researcher and engineer at Rosenxt Group, studying Artificial Intelligence at UIT, VNU-HCM.
 
-I work on NLP, language models, and AI systems—from research experiments to model deployment. My interests include multilingual NLP, retrieval, multi-agent systems, and NeuroEvolution.
+I work on NLP, language models, and AI systems—from research experiments to model deployment. My interests include multilingual NLP, multi-agent systems, and NeuroEvolution.
 
 ## Things I'm building
 
